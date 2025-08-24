@@ -1,0 +1,37 @@
+AllCards Wallet Privacy Policy
+
+🔒 Your Privacy is Our Priority
+
+AllCards Wallet is designed with privacy and security at its core. We believe your financial data should remain completely private and under your control.
+
+�� What We Collect:
+• Card information you manually enter (encrypted locally)
+• Your profile information (name, phone, preferences)
+• App settings and preferences
+
+❌ What We DON'T Collect:
+• No transaction data or spending information
+• No banking account access
+• No location data
+• No analytics or crash reports
+• No third-party tracking
+
+🔐 How We Protect Your Data:
+• All data stored locally on your device only
+• Military-grade SQLCipher encryption
+• No cloud sync or data transmission
+• No internet permissions required for core features
+
+�� Data Sharing:
+• We do NOT sell, rent, or share your data
+• We do NOT use data for advertising
+• We do NOT sync to cloud services
+• We do NOT send data to third parties
+
+👤 Your Control:
+• Complete control over all your data
+• Delete any information at any time
+• Export data for backup
+• Uninstall to remove all data
+
+📞 Contact: allcards.team@gmail.com
